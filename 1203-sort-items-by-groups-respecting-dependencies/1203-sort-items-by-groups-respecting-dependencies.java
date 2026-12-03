@@ -1,67 +1,48 @@
-import java.util.*;
-
 class Solution {
-    public int[] sortItems(int n, int m, int[] group, List<List<Integer>> beforeItems) {
-        for (int i = 0; i < n; i++) {
-            if (group[i] == -1) group[i] = m++;
-        }
+  public int[] sortItems(int n, int m, int[] group, List<List<Integer>> beforeItems) {
+    List<Integer>[] graph = new List[n + m];
+    int[] inDegrees = new int[n + m];
 
-        List<Integer>[] itemGraph = new ArrayList[n];
-        List<Integer>[] groupGraph = new ArrayList[m];
+    for (int i = 0; i < graph.length; ++i)
+      graph[i] = new ArrayList<>();
 
-        for (int i = 0; i < n; i++) itemGraph[i] = new ArrayList<>();
-        for (int i = 0; i < m; i++) groupGraph[i] = new ArrayList<>();
-
-        int[] itemIndegree = new int[n];
-        int[] groupIndegree = new int[m];
-
-        for (int v = 0; v < n; v++) {
-            for (int u : beforeItems.get(v)) {
-                itemGraph[u].add(v);
-                itemIndegree[v]++;
-
-                if (group[u] != group[v]) {
-                    groupGraph[group[u]].add(group[v]);
-                    groupIndegree[group[v]]++;
-                }
-            }
-        }
-
-        List<Integer> itemOrder = topoSort(itemGraph, itemIndegree, n);
-        List<Integer> groupOrder = topoSort(groupGraph, groupIndegree, m);
-
-        if (itemOrder.isEmpty() || groupOrder.isEmpty()) return new int[0];
-
-        Map<Integer, List<Integer>> map = new HashMap<>();
-        for (int item : itemOrder) {
-            map.computeIfAbsent(group[item], k -> new ArrayList<>()).add(item);
-        }
-
-        List<Integer> ans = new ArrayList<>();
-        for (int g : groupOrder) {
-            ans.addAll(map.getOrDefault(g, new ArrayList<>()));
-        }
-
-        return ans.stream().mapToInt(i -> i).toArray();
+    for (int i = 0; i < group.length; ++i) {
+      if (group[i] == -1)
+        continue;
+      graph[group[i] + n].add(i);
+      ++inDegrees[i];
     }
 
-    private List<Integer> topoSort(List<Integer>[] graph, int[] indegree, int n) {
-        Queue<Integer> q = new LinkedList<>();
-        List<Integer> order = new ArrayList<>();
-
-        for (int i = 0; i < n; i++) {
-            if (indegree[i] == 0) q.offer(i);
+    for (int i = 0; i < beforeItems.size(); ++i)
+      for (final int b : beforeItems.get(i)) {
+        final int u = group[b] == -1 ? b : group[b] + n;
+        final int v = group[i] == -1 ? i : group[i] + n;
+        if (u == v) { 
+          graph[b].add(i);
+          ++inDegrees[i];
+        } else {
+          graph[u].add(v);
+          ++inDegrees[v];
         }
+      }
 
-        while (!q.isEmpty()) {
-            int u = q.poll();
-            order.add(u);
+    List<Integer> ans = new ArrayList<>();
 
-            for (int v : graph[u]) {
-                if (--indegree[v] == 0) q.offer(v);
-            }
-        }
+    for (int i = 0; i < n + m; ++i)
+      if (inDegrees[i] == 0) 
+        dfs(graph, i, inDegrees, n, ans);
 
-        return order.size() == n ? order : new ArrayList<>();
-    }
+    return ans.size() == n ? ans.stream().mapToInt(Integer::intValue).toArray() : new int[] {};
+  }
+
+  private void dfs(List<Integer>[] graph, int u, int[] inDegrees, int n, List<Integer> ans) {
+    if (u < n)
+      ans.add(u);
+
+    inDegrees[u] = -1; 
+
+    for (final int v : graph[u])
+      if (--inDegrees[v] == 0)
+        dfs(graph, v, inDegrees, n, ans);
+  }
 }
