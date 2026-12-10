@@ -127,6 +127,7 @@ You can explore the code files, run them in your preferred IDE, and use them for
 | [2183-count-array-pairs-divisible-by-k](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2183-count-array-pairs-divisible-by-k/) | Hard |
 | [2196-create-binary-tree-from-descriptions](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2256-minimum-average-difference](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2498-frog-jump-ii](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2498-frog-jump-ii/) | Medium |
@@ -357,6 +358,7 @@ You can explore the code files, run them in your preferred IDE, and use them for
 | [2094-finding-3-digit-even-numbers](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2183-count-array-pairs-divisible-by-k/) | Hard |
 | [2196-create-binary-tree-from-descriptions](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2540-minimum-common-value](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2540-minimum-common-value/) | Easy |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
@@ -930,6 +932,7 @@ You can explore the code files, run them in your preferred IDE, and use them for
 | [1260-shift-2d-grid](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/1260-shift-2d-grid/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3360-stone-removal-game](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
