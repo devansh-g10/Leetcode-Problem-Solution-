@@ -124,6 +124,7 @@ You can explore the code files, run them in your preferred IDE, and use them for
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2094-finding-3-digit-even-numbers](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2126-destroying-asteroids](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2126-destroying-asteroids/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
@@ -591,6 +592,7 @@ You can explore the code files, run them in your preferred IDE, and use them for
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -641,6 +643,7 @@ You can explore the code files, run them in your preferred IDE, and use them for
 | ------- | ------- |
 | [0654-maximum-binary-tree](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0654-maximum-binary-tree/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 ## Binary Tree
 | Problem Name | Difficulty |
