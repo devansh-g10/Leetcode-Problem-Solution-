@@ -368,6 +368,7 @@ You can explore the code files, run them in your preferred IDE, and use them for
 | [2094-finding-3-digit-even-numbers](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2183-count-array-pairs-divisible-by-k/) | Hard |
 | [2196-create-binary-tree-from-descriptions](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2540-minimum-common-value](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2540-minimum-common-value/) | Easy |
@@ -550,6 +551,7 @@ You can explore the code files, run them in your preferred IDE, and use them for
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2409-count-days-spent-together](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2409-count-days-spent-together/) | Easy |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2904-shortest-and-lexicographically-smallest-beautiful-string/) | Medium |
@@ -752,6 +754,7 @@ You can explore the code files, run them in your preferred IDE, and use them for
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
