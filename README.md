@@ -262,6 +262,7 @@ You can explore the code files, run them in your preferred IDE, and use them for
 | [0543-diameter-of-binary-tree](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0547-number-of-provinces/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0684-redundant-connection](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0684-redundant-connection/) | Medium |
 | [0685-redundant-connection-ii](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0685-redundant-connection-ii/) | Hard |
 | [0721-accounts-merge](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0721-accounts-merge/) | Medium |
@@ -314,6 +315,7 @@ You can explore the code files, run them in your preferred IDE, and use them for
 | [0515-find-largest-value-in-each-tree-row](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0547-number-of-provinces](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0547-number-of-provinces/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0684-redundant-connection](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0684-redundant-connection/) | Medium |
 | [0685-redundant-connection-ii](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0685-redundant-connection-ii/) | Hard |
 | [0721-accounts-merge](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0721-accounts-merge/) | Medium |
@@ -460,6 +462,7 @@ You can explore the code files, run them in your preferred IDE, and use them for
 | [0486-predict-the-winner](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0486-predict-the-winner/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0633-sum-of-square-numbers/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0836-rectangle-overlap](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0836-rectangle-overlap/) | Easy |
 | [0877-stone-game](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0877-stone-game/) | Medium |
 | [1140-stone-game-ii](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/1140-stone-game-ii/) | Medium |
@@ -688,6 +691,7 @@ You can explore the code files, run them in your preferred IDE, and use them for
 | [0078-subsets](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0090-subsets-ii/) | Medium |
 | [0191-number-of-1-bits](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0191-number-of-1-bits/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/devansh-g10/Leetcode-Problem-Solution-/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
